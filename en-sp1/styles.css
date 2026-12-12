@@ -307,3 +307,5 @@ div.vmedia{cursor:default}
   .offers{grid-template-columns:1fr;max-width:520px;margin:0 auto}
   .ocard.main{transform:none}
 }
+
+.av.ph{background:#dfe5e1;overflow:hidden;padding:0}.av.ph img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
